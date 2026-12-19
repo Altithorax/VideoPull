@@ -1,0 +1,215 @@
+/* VideoPull — Injected button styles across YouTube, Instagram, and Twitter/X */
+
+/* YouTube Watch Page pill button */
+.vp-yt-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  height: 36px !important;
+  padding: 0 14px !important;
+  margin-left: 8px !important;
+  border: none !important;
+  border-radius: 18px !important;
+  background: var(--yt-spec-badge-chip-background, rgba(255, 255, 255, 0.1)) !important;
+  color: var(--yt-spec-text-primary, #f1f1f1) !important;
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 36px !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  transition: background-color 0.15s ease, transform 0.1s ease !important;
+  box-sizing: border-box !important;
+}
+
+.vp-yt-btn:hover {
+  background: var(--yt-spec-mono-tonal-hover, rgba(255, 255, 255, 0.2)) !important;
+}
+
+.vp-yt-btn:active {
+  transform: scale(0.97) !important;
+}
+
+.vp-yt-btn svg {
+  width: 18px !important;
+  height: 18px !important;
+  flex-shrink: 0 !important;
+}
+
+/* YouTube Shorts vertical action button */
+.vp-yt-shorts-wrap {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 8px 0 !important;
+  cursor: pointer !important;
+}
+
+.vp-yt-shorts-btn {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  border: none !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(8px) !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease, transform 0.12s ease !important;
+}
+
+.vp-yt-shorts-btn:hover {
+  background: rgba(99, 102, 241, 0.85) !important;
+  transform: scale(1.06) !important;
+}
+
+.vp-yt-shorts-label {
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: var(--yt-spec-text-primary, #ffffff) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6) !important;
+  user-select: none !important;
+}
+
+/* Twitter / X tweet action bar button */
+.vp-tw-wrap {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+}
+
+.vp-tw-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  min-width: 34.75px !important;
+  height: 34.75px !important;
+  padding: 0 6px !important;
+  border: none !important;
+  border-radius: 9999px !important;
+  background: transparent !important;
+  color: rgb(113, 118, 123) !important;
+  cursor: pointer !important;
+  transition: background-color 0.18s ease, color 0.18s ease !important;
+}
+
+.vp-tw-btn:hover {
+  background: rgba(29, 155, 240, 0.12) !important;
+  color: rgb(29, 155, 240) !important;
+}
+
+.vp-tw-btn svg {
+  width: 18.75px !important;
+  height: 18.75px !important;
+  display: block !important;
+}
+
+/* Instagram action bar & overlay buttons */
+.vp-ig-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 40px !important;
+  height: 40px !important;
+  padding: 8px !important;
+  border: none !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: inherit !important;
+  cursor: pointer !important;
+  transition: opacity 0.15s ease, transform 0.12s ease !important;
+}
+
+.vp-ig-action-btn:hover {
+  opacity: 0.65 !important;
+  transform: scale(1.06) !important;
+}
+
+.vp-ig-action-btn svg {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.vp-ig-overlay-btn {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  z-index: 999 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  height: 34px !important;
+  padding: 0 12px !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  border-radius: 9999px !important;
+  background: rgba(18, 18, 24, 0.78) !important;
+  backdrop-filter: blur(10px) !important;
+  color: #ffffff !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  pointer-events: auto !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35) !important;
+  transition: background-color 0.15s ease, transform 0.12s ease !important;
+}
+
+.vp-ig-overlay-btn:hover {
+  background: rgba(99, 102, 241, 0.92) !important;
+  transform: scale(1.04) !important;
+}
+
+.vp-ig-overlay-btn svg {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+/* Generic web & Reddit floating overlay button */
+.vp-generic-overlay-btn {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  z-index: 2147483000 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  height: 32px !important;
+  padding: 0 11px !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  border-radius: 9999px !important;
+  background: rgba(15, 17, 26, 0.72) !important;
+  backdrop-filter: blur(8px) !important;
+  color: #ffffff !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  pointer-events: auto !important;
+  opacity: 0.78 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.38) !important;
+  transition: opacity 0.15s ease, background-color 0.15s ease, transform 0.12s ease !important;
+}
+
+.vp-generic-overlay-btn:hover {
+  opacity: 1 !important;
+  background: rgba(99, 102, 241, 0.94) !important;
+  transform: scale(1.04) !important;
+}
+
+.vp-generic-overlay-btn svg {
+  width: 14px !important;
+  height: 14px !important;
+  flex-shrink: 0 !important;
+}
+
+.vp-reddit-overlay-btn {
+  z-index: 200 !important;
+}

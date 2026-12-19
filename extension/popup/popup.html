@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoPull</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand-row">
+        <img src="../icons/icon48.png" alt="VideoPull" class="logo" />
+        <div>
+          <h1>VideoPull</h1>
+          <p class="subtitle">YouTube · Instagram · X · Reddit · Web</p>
+        </div>
+      </div>
+      <button id="refreshBtn" class="icon-btn" title="Verificar servidor local">↻</button>
+    </header>
+
+    <section id="serverCard" class="card status-card">
+      <div class="status-row">
+        <span id="statusDot" class="dot checking"></span>
+        <div class="status-text">
+          <div id="statusTitle" class="status-title">Verificando servidor local...</div>
+          <div id="statusSub" class="status-sub">127.0.0.1:17890</div>
+        </div>
+      </div>
+      <div id="offlineHelp" class="offline-help hidden">
+        <p>Para liberar todas as qualidades HD (1080p/4K) e extração de áudio MP3, inicie o servidor local:</p>
+        <div class="cmd-row">
+          <code id="startCmd">./server/start.sh</code>
+          <button id="copyCmdBtn" class="small-btn">Copiar</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickTabCard" class="card hidden">
+      <div class="section-head">
+        <span class="section-label">Aba Atual</span>
+        <span id="tabPlatform" class="pill"></span>
+      </div>
+      <button id="analyzeTabBtn" class="primary-btn">Carregar qualidades desta página</button>
+      <div id="quickResults" class="quick-results hidden"></div>
+    </section>
+
+    <section class="card settings-card">
+      <div class="section-head">
+        <span class="section-label">Configurações</span>
+      </div>
+
+      <label class="field">
+        <span>Modo de funcionamento</span>
+        <select id="modeSelect">
+          <option value="auto">Automático (Servidor Local → Navegador)</option>
+          <option value="server">Somente Servidor Local (yt-dlp)</option>
+          <option value="browser">Somente Navegador</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Formato de áudio preferido</span>
+        <select id="audioFormatSelect">
+          <option value="mp3">MP3 (Compatibilidade máxima)</option>
+          <option value="m4a">M4A (AAC original)</option>
+          <option value="opus">OPUS (Alta eficiência)</option>
+          <option value="wav">WAV (Sem compressão)</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Cookies do navegador (posts privados/login)</span>
+        <select id="cookiesSelect">
+          <option value="none">Desativado (padrão)</option>
+          <option value="chrome">Google Chrome</option>
+          <option value="chromium">Chromium</option>
+          <option value="brave">Brave</option>
+          <option value="firefox">Firefox</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Endereço do servidor local</span>
+        <input id="serverUrlInput" type="text" placeholder="http://127.0.0.1:17890" />
+      </label>
+
+      <button id="saveBtn" class="secondary-btn">Salvar configurações</button>
+      <div id="saveFeedback" class="feedback hidden"></div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
